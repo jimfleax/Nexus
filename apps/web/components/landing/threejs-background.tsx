@@ -1,5 +1,6 @@
 /**
  * @file threejs-background.tsx
+ * @deprecated Legacy WebGL backdrop used only by `landing-hero.tsx`.
  * @description A 3D WebGL fluid background using React Three Fiber.
  * @architecture Renders a Three.js canvas in the background of the landing page hero section, reacting to scroll progress.
  */

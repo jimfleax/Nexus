@@ -1,5 +1,6 @@
 /**
  * @file locomotive-provider.tsx
+ * @deprecated Legacy smooth scroll provider used only by `app/page.legacy.tsx`.
  * @description Client-side provider that initializes Locomotive Scroll on mount.
  * @architecture Wraps the application to provide smooth scrolling capabilities via Locomotive Scroll.
  */

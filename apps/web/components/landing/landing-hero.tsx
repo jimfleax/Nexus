@@ -1,5 +1,6 @@
 /**
  * @file landing-hero.tsx
+ * @deprecated Legacy hero section replaced by `NexusLanding` and `GlyphPortal`. Kept for reference/backup with `app/page.legacy.tsx`.
  * @description Hero section for the Nexus public landing page.
  * @architecture Client component: pinned section with a 3D fluid WebGL backdrop using GSAP ScrollTrigger.
  */

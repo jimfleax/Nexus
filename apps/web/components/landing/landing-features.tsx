@@ -1,5 +1,6 @@
 /**
  * @file landing-features.tsx
+ * @deprecated Legacy features section replaced by `NexusLanding`. Kept for reference/backup with `app/page.legacy.tsx`.
  * @description Animated features section for the landing page.
  * @architecture Client component using GSAP ScrollTrigger for horizontal scroll animations.
  */

@@ -2,6 +2,7 @@
 
 /**
  * @file landing-sections.tsx
+ * @deprecated Legacy landing sections replaced by `NexusLanding`. Kept for reference/backup with `app/page.legacy.tsx`.
  * @description Boilerplate sections for the Nexus public landing page: features,
  *   workspace highlight, and footer. Each section is intentionally minimal so it can
  *   be fleshed out progressively.

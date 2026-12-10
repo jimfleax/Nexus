@@ -3,19 +3,13 @@
  * @description Public landing homepage served at / for unauthenticated viewers. When a valid
  *   session cookie is present, authenticated users are sent to their dashboard home at /home.
  * @architecture Server component. Resolves the session once via getSessionUser and conditionally
- *   redirects to /home, otherwise renders the brand landing page (nav, hero, sections, footer).
+ *   redirects to /home, otherwise renders the NexusLanding GlyphPortal composition.
+ *   Legacy page preserved in `app/page.legacy.tsx`.
  */
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { getSessionUser } from "@/lib/session";
-import { LandingHero } from "@/components/landing/landing-hero";
-import {
-  LandingWorkspace,
-  LandingFooter,
-} from "@/components/landing/landing-sections";
-import { LandingFeatures } from "@/components/landing/landing-features";
-import { LocomotiveProvider } from "@/components/landing/locomotive-provider";
-import { BackToTop } from "@/components/landing/back-to-top";
+import { NexusLanding } from "@/components/landing/nexus-landing";
 
 export const metadata: Metadata = {
   title: "Nexus — A quiet home for your research and learning",
@@ -43,17 +37,5 @@ export default async function LandingPage() {
     redirect("/home");
   }
 
-  return (
-    <LocomotiveProvider>
-      <div className="min-h-screen bg-white text-zinc-900 antialiased">
-        <main>
-          <LandingHero />
-          <LandingFeatures />
-          <LandingWorkspace />
-        </main>
-        <LandingFooter />
-        <BackToTop />
-      </div>
-    </LocomotiveProvider>
-  );
+  return <NexusLanding />;
 }

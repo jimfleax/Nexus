@@ -1,5 +1,6 @@
 /**
  * @file back-to-top.tsx
+ * @deprecated Legacy back-to-top button used only by `app/page.legacy.tsx`.
  * @description A floating action button to scroll back to the top of the page.
  * @architecture Client component, manages visibility based on window scroll position.
  */
