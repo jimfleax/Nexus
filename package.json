@@ -33,6 +33,7 @@
     "follow-redirects": "^1.16.2",
     "ip-address": "^10.7.5",
     "minimatch@^10.0.0": "^11.0.1",
+    "mongodb": "^7.9.1",
     "postcss-selector-parser": "^6.1.5",
     "source-map-js": "^1.2.2",
     "systeminformation": "^5.33.19",
