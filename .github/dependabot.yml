@@ -46,6 +46,11 @@ updates:
             "prettier",
             "@typescript-eslint/*",
           ]
+    ignore:
+      # Root package.json overrides typescript to ^5.9.3 while workspaces declare ^7.0.2,
+      # causing Dependabot's linting group update to fail with dependency_file_not_resolvable.
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
 
   # ── GitHub Actions workflow deps ──
   - package-ecosystem: "github-actions"
