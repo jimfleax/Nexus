@@ -31,7 +31,7 @@
     "locomotive-scroll": "^5.1.2",
     "lodash.debounce": "^4.0.8",
     "lucide-react": "^1.93.0",
-    "motion": "^13.2.0",
+    "motion": "^15.0.3",
     "next": "16.5.2",
     "patch-package": "^8.0.1",
     "react": "19.3.1",
